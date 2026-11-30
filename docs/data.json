@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:45:07Z",
+  "generated_at": "2026-11-30T00:08:00Z",
   "data_origin": "BoxerBase public views and optionally Instagram official API",
   "boxers": [
     {
@@ -337,10 +337,10 @@
   ],
   "instagram": [],
   "errors": [],
-  "boxers_checked_at": "2026-11-29T21:45:07Z",
+  "boxers_checked_at": "2026-11-30T00:08:00Z",
   "club_id": "mZjkT0LW248X",
   "club_url": "https://boxerbase.com/o/mZjkT0LW248X/boxers",
-  "matches_checked_at": "2026-11-29T21:45:07Z",
+  "matches_checked_at": "2026-11-30T00:08:00Z",
   "registrations": [
     {
       "boxer_id": "W9dy-RM88aLL",
@@ -354,7 +354,7 @@
       "event_date": "2026-11-29",
       "observed_at": "2026-11-29T21:46:14Z",
       "coverage": "filtered_public_browser_ui",
-      "current_visibility": "verified_in_latest_public_search"
+      "current_visibility": "previously_observed"
     },
     {
       "boxer_id": "ir_z7p9BvsZM",
@@ -368,7 +368,7 @@
       "event_date": "2026-11-29",
       "observed_at": "2026-11-29T21:46:14Z",
       "coverage": "filtered_public_browser_ui",
-      "current_visibility": "verified_in_latest_public_search"
+      "current_visibility": "previously_observed"
     },
     {
       "boxer_id": "RyBcZO1fI2Rb",
@@ -382,7 +382,7 @@
       "event_date": "2026-11-29",
       "observed_at": "2026-11-29T21:46:14Z",
       "coverage": "filtered_public_browser_ui",
-      "current_visibility": "verified_in_latest_public_search"
+      "current_visibility": "previously_observed"
     },
     {
       "boxer_id": "PxXnRMHDTclP",
@@ -396,18 +396,12 @@
       "event_date": "2026-11-29",
       "observed_at": "2026-11-29T21:46:14Z",
       "coverage": "filtered_public_browser_ui",
-      "current_visibility": "verified_in_latest_public_search"
+      "current_visibility": "previously_observed"
     }
   ],
-  "registrations_checked_at": "2026-11-29T21:46:19Z",
+  "registrations_checked_at": "2026-11-30T00:09:17Z",
   "registration_coverage": "Public browser search; organiser-hidden entries are unavailable.",
   "discovered_events": [
-    {
-      "id": "sLxr0jrZoH9X",
-      "name": "Espoon Skabat",
-      "date": "2026-11-29",
-      "url": "https://fin.boxerbase.com/e/sLxr0jrZoH9X"
-    },
     {
       "id": "DxgdbRx46tR-",
       "name": "NYRKKEILYN SM 2026",
@@ -421,8 +415,8 @@
       "url": "https://fin.boxerbase.com/e/sF2N_t76z4c_"
     }
   ],
-  "events_checked_at": "2026-11-29T21:45:07Z",
-  "registrations_first_page_checked_at": "2026-11-29T21:45:07Z",
+  "events_checked_at": "2026-11-30T00:08:00Z",
+  "registrations_first_page_checked_at": "2026-11-30T00:08:00Z",
   "boxer_id_aliases": {
     "KyEKnjm-NRp4": "Pi3gCaWD-7jD",
     "U2N_OOYxyFui": "h9XYEbAs3Py4",
