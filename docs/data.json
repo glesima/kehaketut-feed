@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:47:38Z",
+  "generated_at": "2026-12-10T08:49:38Z",
   "data_origin": "BoxerBase public views and optionally Instagram official API",
   "boxers": [
     {
@@ -337,13 +337,13 @@
   ],
   "instagram": [],
   "errors": [],
-  "boxers_checked_at": "2026-12-09T14:47:38Z",
+  "boxers_checked_at": "2026-12-10T08:49:38Z",
   "club_id": "mZjkT0LW248X",
   "club_url": "https://boxerbase.com/o/mZjkT0LW248X/boxers",
-  "matches_checked_at": "2026-12-09T14:47:38Z",
+  "matches_checked_at": "2026-12-10T08:49:38Z",
   "registrations": [],
-  "registrations_checked_at": "2026-12-08T20:24:02Z",
-  "registration_coverage": "Initial public page; browser search will verify all visible public results.",
+  "registrations_checked_at": "2026-12-10T08:50:52Z",
+  "registration_coverage": "Public browser search; organiser-hidden entries are unavailable.",
   "discovered_events": [
     {
       "id": "sF2N_t76z4c_",
@@ -356,10 +356,16 @@
       "name": "Salikisat Rovaniemi",
       "date": "2027-01-09",
       "url": "https://fin.boxerbase.com/e/A1j6bU9Czk0u"
+    },
+    {
+      "id": "eei8RNt6UaOF",
+      "name": "TUL-TURNAUS / TOURNAMENT ELITE",
+      "date": "2027-01-15",
+      "url": "https://fin.boxerbase.com/e/eei8RNt6UaOF"
     }
   ],
-  "events_checked_at": "2026-12-09T14:47:38Z",
-  "registrations_first_page_checked_at": "2026-12-09T14:47:38Z",
+  "events_checked_at": "2026-12-10T08:49:38Z",
+  "registrations_first_page_checked_at": "2026-12-10T08:49:38Z",
   "boxer_id_aliases": {
     "KyEKnjm-NRp4": "Pi3gCaWD-7jD",
     "U2N_OOYxyFui": "h9XYEbAs3Py4",
