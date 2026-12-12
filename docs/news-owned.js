@@ -5,6 +5,13 @@
  window.RKK_OWNED_NEWS={
   version:1,
   items:[{
+   url:"https://glesima.github.io/kehaketut-feed/tiedotteet/kilpailija-harrastajaryhman-joulutauko-2026.html",
+   title:"Kilpailija-/harrastajaryhmän joulutauko",
+   date:"12.12.2026",
+   excerpt:"Kilpailija-/harrastajaryhmän ohjatut harjoitukset ovat tauolla 14.12.2026–10.1.2027. Treenit jatkuvat maanantaina 11.1.2027.",
+   groups:["competitive"],
+   status:"published"
+  },{
    url:"https://glesima.github.io/kehaketut-feed/tiedotteet/maarjo-ranne-maaratietoista-nyrkkeilya-2026-11-23.html",
    title:"Maarjo Ranne – määrätietoinen harjoittelu näkyy kehässä",
    date:"23.11.2026",

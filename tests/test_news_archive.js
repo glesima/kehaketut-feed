@@ -68,7 +68,15 @@ async function render(snapshot){
  const maarjoURL="https://glesima.github.io/kehaketut-feed/tiedotteet/maarjo-ranne-maaratietoista-nyrkkeilya-2026-11-23.html";
  const maarjoCard=cards.find(c=>find(c,"a").some(a=>a.href===maarjoURL));
  assert.ok(maarjoCard,"Maarjo Ranne article is in the archive");
- assert.equal(cards[0],maarjoCard,"The newest 23.11. athlete article leads the archive");
+ const breakURL="https://glesima.github.io/kehaketut-feed/tiedotteet/kilpailija-harrastajaryhman-joulutauko-2026.html";
+ const breakCard=cards.find(c=>find(c,"a").some(a=>a.href===breakURL));
+ assert.ok(breakCard,"The holiday notice is in the archive");
+ assert.equal(cards[0],breakCard,"The latest club notice leads the archive");
+ assert.match(text(breakCard),/14\.12\.2026–10\.1\.2027/);
+ const breakArticle=fs.readFileSync("docs/tiedotteet/kilpailija-harrastajaryhman-joulutauko-2026.html","utf8");
+ assert.match(breakArticle,/maanantaina 11\.1\.2027/);
+ assert.match(breakArticle,/Se ei koske kuntonyrkkeilyryhmiä/);
+ assert.equal(find(breakCard,"img").length,0,"The notice does not use unrelated imagery");
  assert.match(text(maarjoCard),/Maarjo Ranne/);
  const maarjoArticle=fs.readFileSync("docs/tiedotteet/maarjo-ranne-maaratietoista-nyrkkeilya-2026-11-23.html","utf8");
  assert.match(maarjoArticle,/www\.kehaketut\.fi\/kilpailijat\/maarjo-ranne/);
@@ -97,7 +105,7 @@ async function render(snapshot){
  }
  // A later native story must come first WITHOUT removing the approved old story.
  const fresh={url:"https://www.kehaketut.fi/uutiset/uusi-uutinen-2026/",
-  title:"Uudempi seurauutinen",date:"24.11.2026",excerpt:"Uusi uutinen"};
+  title:"Uudempi seurauutinen",date:"13.12.2026",excerpt:"Uusi uutinen"};
  const newer=await render({items:native.items.concat([fresh])});
  const newerCards=find(newer,"article");
  assert.match(text(newerCards[0]),/Uudempi seurauutinen/);
