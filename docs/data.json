@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:51:54Z",
+  "generated_at": "2026-12-13T08:33:41Z",
   "data_origin": "BoxerBase public views and optionally Instagram official API",
   "boxers": [
     {
@@ -337,20 +337,14 @@
   ],
   "instagram": [],
   "errors": [],
-  "boxers_checked_at": "2026-12-12T16:51:54Z",
+  "boxers_checked_at": "2026-12-13T08:33:41Z",
   "club_id": "mZjkT0LW248X",
   "club_url": "https://boxerbase.com/o/mZjkT0LW248X/boxers",
-  "matches_checked_at": "2026-12-12T16:51:54Z",
+  "matches_checked_at": "2026-12-13T08:33:41Z",
   "registrations": [],
-  "registrations_checked_at": "2026-12-12T16:53:10Z",
+  "registrations_checked_at": "2026-12-13T08:34:56Z",
   "registration_coverage": "Public browser search; organiser-hidden entries are unavailable.",
   "discovered_events": [
-    {
-      "id": "sF2N_t76z4c_",
-      "name": "Someron Nyrkkeilykilpailut",
-      "date": "2026-12-12",
-      "url": "https://fin.boxerbase.com/e/sF2N_t76z4c_"
-    },
     {
       "id": "A1j6bU9Czk0u",
       "name": "Salikisat Rovaniemi",
@@ -364,8 +358,8 @@
       "url": "https://fin.boxerbase.com/e/eei8RNt6UaOF"
     }
   ],
-  "events_checked_at": "2026-12-12T16:51:54Z",
-  "registrations_first_page_checked_at": "2026-12-12T16:51:54Z",
+  "events_checked_at": "2026-12-13T08:33:41Z",
+  "registrations_first_page_checked_at": "2026-12-13T08:33:41Z",
   "boxer_id_aliases": {
     "KyEKnjm-NRp4": "Pi3gCaWD-7jD",
     "U2N_OOYxyFui": "h9XYEbAs3Py4",
