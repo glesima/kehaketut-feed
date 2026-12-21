@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:30:44Z",
+  "generated_at": "2026-12-21T08:50:09Z",
   "data_origin": "BoxerBase public views and optionally Instagram official API",
   "boxers": [
     {
@@ -337,12 +337,12 @@
   ],
   "instagram": [],
   "errors": [],
-  "boxers_checked_at": "2026-12-20T23:30:44Z",
+  "boxers_checked_at": "2026-12-21T08:50:09Z",
   "club_id": "mZjkT0LW248X",
   "club_url": "https://boxerbase.com/o/mZjkT0LW248X/boxers",
-  "matches_checked_at": "2026-12-20T23:30:44Z",
+  "matches_checked_at": "2026-12-21T08:50:09Z",
   "registrations": [],
-  "registrations_checked_at": "2026-12-20T23:31:40Z",
+  "registrations_checked_at": "2026-12-21T08:51:05Z",
   "registration_coverage": "Public browser search; organiser-hidden entries are unavailable.",
   "discovered_events": [
     {
@@ -358,8 +358,8 @@
       "url": "https://fin.boxerbase.com/e/eei8RNt6UaOF"
     }
   ],
-  "events_checked_at": "2026-12-20T23:30:44Z",
-  "registrations_first_page_checked_at": "2026-12-20T23:30:44Z",
+  "events_checked_at": "2026-12-21T08:50:09Z",
+  "registrations_first_page_checked_at": "2026-12-21T08:50:09Z",
   "boxer_id_aliases": {
     "KyEKnjm-NRp4": "Pi3gCaWD-7jD",
     "U2N_OOYxyFui": "h9XYEbAs3Py4",
