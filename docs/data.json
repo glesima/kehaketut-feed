@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:45:37Z",
+  "generated_at": "2026-12-28T23:48:31Z",
   "data_origin": "BoxerBase public views and optionally Instagram official API",
   "boxers": [
     {
@@ -337,12 +337,12 @@
   ],
   "instagram": [],
   "errors": [],
-  "boxers_checked_at": "2026-12-28T09:45:37Z",
+  "boxers_checked_at": "2026-12-28T23:48:31Z",
   "club_id": "mZjkT0LW248X",
   "club_url": "https://boxerbase.com/o/mZjkT0LW248X/boxers",
-  "matches_checked_at": "2026-12-28T09:45:37Z",
+  "matches_checked_at": "2026-12-28T23:48:31Z",
   "registrations": [],
-  "registrations_checked_at": "2026-12-28T09:46:34Z",
+  "registrations_checked_at": "2026-12-28T23:49:54Z",
   "registration_coverage": "Public browser search; organiser-hidden entries are unavailable.",
   "discovered_events": [
     {
@@ -356,10 +356,16 @@
       "name": "TUL-TURNAUS / TOURNAMENT ELITE",
       "date": "2027-01-15",
       "url": "https://fin.boxerbase.com/e/eei8RNt6UaOF"
+    },
+    {
+      "id": "GGYeahw2gm6Y",
+      "name": "Konala Fights 4",
+      "date": "2027-01-30",
+      "url": "https://fin.boxerbase.com/e/GGYeahw2gm6Y"
     }
   ],
-  "events_checked_at": "2026-12-28T09:45:37Z",
-  "registrations_first_page_checked_at": "2026-12-28T09:45:37Z",
+  "events_checked_at": "2026-12-28T23:48:31Z",
+  "registrations_first_page_checked_at": "2026-12-28T23:48:31Z",
   "boxer_id_aliases": {
     "KyEKnjm-NRp4": "Pi3gCaWD-7jD",
     "U2N_OOYxyFui": "h9XYEbAs3Py4",
